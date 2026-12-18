@@ -150,6 +150,12 @@
   <img width="100%" src="https://github-widgetbox.vercel.app/api/profile?username=hexgrav&data=followers,repositories,stars,commits&theme=nautical"/>
 </div>
 
+<h3 align="center">🔄 Atividade recente</h3>
+
+<p align="center">
+  <img src="./assets/recent-activity.svg" alt="Últimos releases e commits do HexGrav" width="100%" />
+</p>
+
 <h3 align="center">💬 Random Dev Quote</h3>
 
 <p align="center">
