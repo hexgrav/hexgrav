@@ -13,11 +13,14 @@
   <a href="https://github.com/hexgrav">
     <img src="https://img.shields.io/badge/Fundador-HexCorp-00C6FF?style=for-the-badge&logo=shield&logoColor=white&labelColor=0f2027" />
   </a>
-  <a href="https://github.com/hexgrav/hexp">
-    <img src="https://img.shields.io/badge/HEXP-MIT-2C5364?style=for-the-badge&logo=opensourceinitiative&logoColor=white&labelColor=0f2027" />
+  <a href="https://github.com/hexgrav/hexp/releases/tag/v1.0.0">
+    <img src="https://img.shields.io/badge/HEXP-v1.0.0-2C5364?style=for-the-badge&logo=shield&logoColor=white&labelColor=0f2027" />
   </a>
-  <a href="https://github.com/hexgrav/SKT">
-    <img src="https://img.shields.io/badge/kore--skills-1001%20skills-00C6FF?style=for-the-badge&logo=stackblitz&logoColor=white&labelColor=0f2027" />
+  <a href="https://github.com/hexgrav/SKT/releases/tag/v1.0.0">
+    <img src="https://img.shields.io/badge/kore--skills-v1.0.0-00C6FF?style=for-the-badge&logo=stackblitz&logoColor=white&labelColor=0f2027" />
+  </a>
+  <a href="https://hexgrav.github.io">
+    <img src="https://img.shields.io/badge/Site-hexgrav.github.io-2C5364?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0f2027" />
   </a>
 </p>
 
@@ -33,33 +36,35 @@
   Sou fundador da <b>HexCorp</b> e construo ferramentas que transformam auditoria de segurança,
   pesquisa e automação em algo que qualquer pessoa consegue usar.<br/>
   Do <b>HEXP</b> — pentest e auditoria autorizada para qualquer LLM — ao <b>kore-skills</b>,
-  minha biblioteca de skills e agentes para o OpenCode.
+  minha biblioteca de skills e agentes para o OpenCode.<br/>
+  🌐 <a href="https://hexgrav.github.io">hexgrav.github.io</a>
 </p>
 
 <h3 align="center">⚡ O que eu faço</h3>
 
 <div align="center">
 
-| 🔐 Segurança | 🤖 Agentes de IA | ⚙️ Automação |
-|:---:|:---:|:---:|
-| Pentest e auditoria autorizada | HEXP para qualquer LLM | Scripts PowerShell |
-| Web, API, app, infra e cloud | Skills e packs no OpenCode | CLI e ferramentas |
-| Relatório + prompt de correção | Bibliotecas de agentes | Rotinas e integrações |
-
-</div>
-
-<h3 align="center">🧩 Projetos em destaque</h3>
+| 🔐 Segurança | 🤖 Agentes de IA | ⚙️ Aut<h3 align="center">🧩 Projetos em destaque</h3>
 
 <p align="center">
   <a href="https://github.com/hexgrav/hexp">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=hexgrav&repo=hexp&bg_color=0d1117&title_color=00C6FF&text_color=E5E7EB&icon_color=00C6FF&hide_border=true&border_radius=12" />
-  </a>
-  <a href="https://github.com/hexgrav/SKT">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=hexgrav&repo=SKT&bg_color=0d1117&title_color=00C6FF&text_color=E5E7EB&icon_color=00C6FF&hide_border=true&border_radius=12" />
+    <img src="./assets/card-hexp.svg" alt="HEXP — Pentest e auditoria de segurança autorizada para qualquer LLM (v1.0.0, MIT)" width="100%" />
   </a>
 </p>
+
 <p align="center">
-  <a href="https://github.com/hexgrav/https-github.com-hexgrav-vibehunt">
+  <a href="https://github.com/hexgrav/SKT">
+    <img src="./assets/card-kore-skills.svg" alt="kore-skills — 1001 skills, 60 packs e 60 agentes para o OpenCode (v1.0.0, MIT)" width="100%" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/hexgrav/vibehunt">
+    <img src="./assets/card-vibehunt.svg" alt="VibeHunt — Auditor black-box não destrutivo para apps web gerados por IA, fork com hardening (MIT)" width="100%" />
+  </a>
+</p>
+
+/hexgrav/https-github.com-hexgrav-vibehunt">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=hexgrav&repo=https-github.com-hexgrav-vibehunt&bg_color=0d1117&title_color=00C6FF&text_color=E5E7EB&icon_color=00C6FF&hide_border=true&border_radius=12" />
   </a>
 </p>
@@ -69,7 +74,8 @@
 <p align="center">
   <b>HexCorp</b> é a marca por trás das minhas ferramentas de segurança e automação.<br/>
   🔐 <b>HEXP</b> — pentest e auditoria autorizada com evidência, risco e plano de correção<br/>
-  🧠 <b>kore-skills</b> — 1001 skills, 60 packs e 60 agentes para escolher o que entra no contexto
+  🧠 <b>kore-skills</b> — 1001 skills, 60 packs e 60 agentes para escolher o que entra no contexto<br/>
+  🕷️ <b>VibeHunt</b> — auditor black-box para apps web gerados por IA (fork com hardening)
 </p>
 
 <p align="center">
@@ -77,7 +83,13 @@
     <img src="https://img.shields.io/badge/Conhecer-HEXP-00C6FF?style=for-the-badge&logo=shield&logoColor=white&labelColor=0f2027" />
   </a>
   <a href="https://github.com/hexgrav/SKT">
-    <img src="https://img.shields.io/badge/Conhecer-kore--skills-2C5364?style=for-the-badge&logo=opensourceinitiative&logoColor=white&labelColor=0f2027" />
+    <img src="https://img.shields.io/badge/Conhecer-kore--skills-2C5364?style=for-the-badge&logo=stackblitz&logoColor=white&labelColor=0f2027" />
+  </a>
+  <a href="https://github.com/hexgrav/vibehunt">
+    <img src="https://img.shields.io/badge/Conhecer-VibeHunt-2C5364?style=for-the-badge&logo=python&logoColor=white&labelColor=0f2027" />
+  </a>
+  <a href="https://hexgrav.github.io">
+    <img src="https://img.shields.io/badge/Abrir-hexgrav.github.io-00C6FF?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0f2027" />
   </a>
 </p>
 
@@ -119,10 +131,18 @@
   <img src="https://streak-stats.demolab.com?user=hexgrav&hide_border=true&border_radius=15&background=0D1117&ring=00C6FF&fire=2C5364&currStreakLabel=00C6FF&sideLabels=E5E7EB&dates=6B7280&currStreakNum=E5E7EB&sideNums=E5E7EB" />
 </div>
 
-<h3 align="center">📈 Contribution Graph</h3>
+<h3 align="center">📈 Contribuições</h3>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/00c6ff/hexgrav" alt="Contribution chart" />
+  <img src="./assets/contrib-3d.svg" alt="Gráfico 3D animado das contribuições do HexGrav" width="100%" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-snake.svg" />
+    <img src="./assets/github-snake-dark.svg" alt="Cobra animada atravessando o gráfico de contribuições do HexGrav" width="100%" />
+  </picture>
 </p>
 
 <div align="center">
