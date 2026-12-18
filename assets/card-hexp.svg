@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 176" width="900" height="176" role="img" aria-labelledby="thexp dhexp">
+  <title id="thexp">HEXP</title>
+  <desc id="dhexp">HEXP — Pentest e auditoria de segurança autorizada para qualquer LLM (v1.0.0, MIT)</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset=".55" stop-color="#0f2027"/>
+      <stop offset="1" stop-color="#123244"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#14323f"/>
+      <stop offset=".55" stop-color="#2c5364"/>
+      <stop offset="1" stop-color="#00c6ff"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00c6ff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#00c6ff" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#00c6ff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#00c6ff" stop-opacity=".30"/>
+      <stop offset="1" stop-color="#00c6ff" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip"><rect x="2" y="2" width="896" height="172" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect x="2" y="2" width="896" height="172" rx="20" fill="url(#bg)"/>
+    <polygon points="812.00,-26.00 858.77,1.00 858.77,55.00 812.00,82.00 765.23,55.00 765.23,1.00" fill="none" stroke="#1b4b5f" stroke-width="1.2" opacity=".4"/>
+    <polygon points="858.00,110.00 883.98,125.00 883.98,155.00 858.00,170.00 832.02,155.00 832.02,125.00" fill="none" stroke="#1b4b5f" stroke-width="1.2" opacity=".35"/>
+    <polygon points="742.00,138.00 755.86,146.00 755.86,162.00 742.00,170.00 728.14,162.00 728.14,146.00" fill="none" stroke="#1b4b5f" stroke-width="1.1" opacity=".3"/>
+    <rect x="-180" y="2" width="180" height="172" fill="url(#sweep)">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="1080 0" dur="7.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <circle cx="68" cy="88" r="58" fill="url(#glow)">
+      <animate attributeName="opacity" values=".45;1;.45" dur="3.8s" repeatCount="indefinite"/>
+    </circle>
+    <polygon points="68.00,49.00 101.77,68.50 101.77,107.50 68.00,127.00 34.23,107.50 34.23,68.50" fill="#0d1117" fill-opacity=".55" stroke="#00c6ff" stroke-width="2.2"/>
+    <polygon points="68.00,58.00 93.98,73.00 93.98,103.00 68.00,118.00 42.02,103.00 42.02,73.00" fill="none" stroke="#2c7f9e" stroke-width="1" opacity=".7" stroke-dasharray="4 5">
+      <animateTransform attributeName="transform" type="rotate" from="0 68 88" to="360 68 88" dur="22s" repeatCount="indefinite"/>
+    </polygon>
+    
+    <path d="M 68 69 L 83 75 V 90 C 83 98 76 104 68 108 C 60 104 53 98 53 90 V 75 Z" fill="#0d1117" fill-opacity=".55" stroke="#00c6ff" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M 61 89 L 66.5 94.5 L 76 82" fill="none" stroke="#e6edf3" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <text x="132" y="63" font-family="'Fira Code','JetBrains Mono',ui-monospace,Consolas,'Courier New',monospace" font-size="30" font-weight="700" fill="#ffffff">HEXP</text>
+    <rect x="218" y="40" width="70" height="26" rx="13" fill="#00c6ff" fill-opacity=".10" stroke="#00c6ff" stroke-opacity=".55" stroke-width="1.2"/>
+    <text x="253" y="57.5" text-anchor="middle" font-family="'Fira Code','JetBrains Mono',ui-monospace,Consolas,'Courier New',monospace" font-size="12" font-weight="700" fill="#7dd3fc">v1.0.0</text>
+
+    <text x="132" y="96" font-family="'Fira Code','JetBrains Mono',ui-monospace,Consolas,'Courier New',monospace" font-size="15.5" fill="#c9d6e2">Pentest e auditoria de segurança autorizada para qualquer LLM</text>
+    <text x="132" y="124" font-family="'Fira Code','JetBrains Mono',ui-monospace,Consolas,'Courier New',monospace" font-size="12" fill="#7dd3fc" letter-spacing=".4">MIT  ·  web, api, app, infra, cloud  ·  relatório + correção</text>
+    <text x="132" y="155" font-family="'Fira Code','JetBrains Mono',ui-monospace,Consolas,'Courier New',monospace" font-size="12" fill="#6f8ea6">github.com/hexgrav/hexp</text>
+
+    <circle cx="848" cy="88" r="22" fill="#00c6ff" fill-opacity=".10" stroke="#00c6ff" stroke-opacity=".6" stroke-width="1.5"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;4 0;0 0" dur="2.4s" repeatCount="indefinite"/>
+      <path d="M 842 80 L 850 88 L 842 96" fill="none" stroke="#00c6ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <rect x="2" y="2" width="896" height="172" rx="20" fill="none" stroke="url(#edge)" stroke-width="1.8"/>
+</svg>
